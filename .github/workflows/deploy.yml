@@ -34,6 +34,8 @@ jobs:
 
       - name: Build
         working-directory: frontend
+        env:
+          VITE_API_BASE_URL: https://mother-reproduction-static-iii.trycloudflare.com
         run: npm run build
 
       - name: Upload Pages artifact
